@@ -17,6 +17,9 @@ layout: archive
 * **Dr. Xuefei Cui** (SDU), 2026 - 
   * Data-driven additive manufacturing, multiphysics field coupling modeling
 
+* **[Dr. Shuo Liu](https://liushuo1999.github.io/)** (SDU), 2027 - 
+  * Distributed systems, wireless networking, and robotics systems
+
 
 ## Ph.D. Students
 <!--## PhD/MPhil Students-->
