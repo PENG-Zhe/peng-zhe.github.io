@@ -5,6 +5,8 @@ layout: archive
 ---
 1. K. Yan, J. Deng, **Z. Peng**, and B. Xiao, "iCross: Efficient and Verifiable Cross-Chain Transmission over Heterogeneous Blockchains", _Frontiers of Computer Science (**FCS**)_, December 2026.
 
+1. X. Cui, J. Chen, D. Wu, X. Yang, **Z. Peng**, and J. Lin, "Current-induced ultrasonic waves modulate plasma thermal non-equilibrium and arc-bubble coupling in underwater directed energy deposition", _International Journal of Heat and Mass Transfer_, December 2026.
+
 1. Q. Han, B. Zhang, Z. Xu, W. S. Yip, S. To, and **Z. Peng**, "PRISM: Visual Learning for Patch-Scale Surface Roughness Prediction in Robotic Precision Manufacturing", _npj Advanced Manufacturing_, November 2026.
 
 1. M. Zhao, **Z. Peng**, Q. Li, C. Zhang, L. Zhu, and B. Xiao, "[OwnerPro: Efficient and Policy-compliant Multi-level Data Processing for Cloud Storage](https://ieeexplore.ieee.org/document/11709483)", _IEEE Transactions on Dependable and Secure Computing (**TDSC**)_, September 2026. (IF: 6.8, JCR Q1)
