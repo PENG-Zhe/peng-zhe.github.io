@@ -20,7 +20,7 @@ He received his Ph.D. degree in Computer Science from The Hong Kong Polytechnic 
 
 His primary research interests focus on data-driven Industrial Intelligence and Systems, including Blockchain and Web 3.0, Trustworthy Machine Learning, Autonomous Systems, Data Security and Privacy. He has published a series of papers in prestigious conferences and journals, such as ACM SIGMOD/CCS, IEEE ICDE/INFOCOM/ICCV/IROS, ACL, IJCV, IEEE TKDE/TMC/TPDS/TDSC/TIFS, etc. 
 
-He received several premium awards, such as Hong Kong RGC Early Career Award 2026, five Best Paper Awards from first-tier conferences, and IEEE Outstanding Service Award 2025. He has been recognized among the World’s Top 2% Scientists by Stanford University for consecutive years since 2024.
+He received several premium awards, such as University Grants Committee (UGC) Early Career Award 2026/27, five Best Paper Awards from first-tier conferences, and IEEE Outstanding Service Award 2025. He has been recognized among the World’s Top 2% Scientists by Stanford University for consecutive years since 2024.
 
 
 
@@ -36,7 +36,7 @@ Undergraduate and MSc students seeking [URIS](https://www.polyu.edu.hk/gs/ug-res
 # News
 <!-- -->
 - [Nov. 2026] Dr Wenhao Li received 2026 UK National Edge AI Hub Future Star Award. Congratulations!🏆 <br>
-- [Jun. 2026] I am honored to receive the Hong Kong Research Grants Council (RGC) Early Career Award.🏆
+- [Jun. 2026] I am honored to receive the University Grants Committee (UGC) Early Career Award.🏆
 - [May 2026] Our paper on Privacy-preserving Decentralized Identity has received the Best Paper Award at IEEE ICC 2026.🏆<br>
 Our paper ObliMIG on Oblivious Storage for Online Data Migration has been accepted by ICDCS 2026. <br>
 Our paper vProChain on Blockchain-based Provenance Verification in IIoT has been accepted by IEEE IoTJ.
