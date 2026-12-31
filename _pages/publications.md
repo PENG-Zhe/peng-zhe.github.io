@@ -3,11 +3,11 @@ title: "Publications"
 permalink: /publications/
 layout: archive
 ---
-1. Y. Guo, M. Xu, H. Song, **Z. Peng**, X. Cheng, and B. Xiao, "LiberSwap: Unraveling Unilateral Optionality Attacks in Universal Atomic Cross-Chain Swaps", _IEEE/ACM Transactions on Networking (**ToN**)_, December 2026.
+1. Y. Guo, M. Xu, H. Song, **Z. Peng**, X. Cheng, and B. Xiao, "LiberSwap: Unraveling Unilateral Optionality Attacks in Universal Atomic Cross-Chain Swaps", _IEEE/ACM Transactions on Networking (**ToN**)_, December 2026. (IF: 5.3, JCR Q1)
 
-1. K. Yan, J. Deng, **Z. Peng**, and B. Xiao, "iCross: Efficient and Verifiable Cross-Chain Transmission over Heterogeneous Blockchains", _Frontiers of Computer Science (**FCS**)_, December 2026.
+1. K. Yan, J. Deng, **Z. Peng**, and B. Xiao, "iCross: Efficient and Verifiable Cross-Chain Transmission over Heterogeneous Blockchains", _Frontiers of Computer Science (**FCS**)_, December 2026. (IF: 7.3, JCR Q1)
 
-1. X. Cui, J. Chen, D. Wu, X. Yang, **Z. Peng**, and J. Lin, "[Current-induced ultrasonic waves modulate plasma thermal non-equilibrium and arc-bubble coupling in underwater directed energy deposition](https://www.sciencedirect.com/science/article/pii/S0017931026018065)", _International Journal of Heat and Mass Transfer_, December 2026.
+1. X. Cui, J. Chen, D. Wu, X. Yang, **Z. Peng**, and J. Lin, "[Current-induced ultrasonic waves modulate plasma thermal non-equilibrium and arc-bubble coupling in underwater directed energy deposition](https://www.sciencedirect.com/science/article/pii/S0017931026018065)", _International Journal of Heat and Mass Transfer_, December 2026. (IF: 6.6, JCR Q1)
 
 1. Q. Han, B. Zhang, Z. Xu, W. S. Yip, S. To, and **Z. Peng**, "PRISM: Visual Learning for Patch-Scale Surface Roughness Prediction in Robotic Precision Manufacturing", _npj Advanced Manufacturing_, November 2026.
 
